@@ -56,7 +56,7 @@ export default function RegisterPage() {
               <input
                 type="text"
                 required
-                className="block w-full px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl text-sm placeholder:text-gray-500 focus:border-black focus:ring-1 focus:ring-black outline-none transition-all"
+                className="block w-full px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl text-sm text-gray-900 placeholder:text-gray-500 focus:border-black focus:ring-1 focus:ring-black outline-none transition-all"
                 placeholder="John Doe"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
@@ -67,7 +67,7 @@ export default function RegisterPage() {
               <input
                 type="email"
                 required
-                className="block w-full px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl text-sm placeholder:text-gray-500 focus:border-black focus:ring-1 focus:ring-black outline-none transition-all"
+                className="block w-full px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl text-sm text-gray-900 placeholder:text-gray-500 focus:border-black focus:ring-1 focus:ring-black outline-none transition-all"
                 placeholder="you@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
@@ -78,7 +78,7 @@ export default function RegisterPage() {
               <input
                 type="password"
                 required
-                className="block w-full px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl text-sm placeholder:text-gray-500 focus:border-black focus:ring-1 focus:ring-black outline-none transition-all"
+                className="block w-full px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl text-sm text-gray-900 placeholder:text-gray-500 focus:border-black focus:ring-1 focus:ring-black outline-none transition-all"
                 placeholder="••••••••"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
